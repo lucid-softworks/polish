@@ -1,0 +1,31 @@
+{
+  "name": "polished",
+  "description": "Browser extension that prettifies JSON, XML, Markdown, YAML, CSV and more.",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "test-server": "tsx test-server/index.ts",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "@hono/node-server": "^1.19.12",
+    "@types/js-yaml": "^4.0.9",
+    "hono": "^4.12.9",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "wxt": "^0.20.20"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.1",
+    "marked": "^17.0.5",
+    "smol-toml": "^1.6.1"
+  }
+}

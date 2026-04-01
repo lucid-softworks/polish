@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#1e1e2e"/>
+  <!-- Left brace -->
+  <path d="M38 34 C38 34 28 34 28 44 L28 56 C28 56 28 64 20 64 C28 64 28 72 28 72 L28 84 C28 94 38 94 38 94"
+    stroke="#89b4fa" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Right brace -->
+  <path d="M90 34 C90 34 100 34 100 44 L100 56 C100 56 100 64 108 64 C100 64 100 72 100 72 L100 84 C100 94 90 94 90 94"
+    stroke="#89b4fa" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Sparkle/diamond center -->
+  <path d="M64 48 L69 62 L64 76 L59 62 Z" fill="#a6e3a1"/>
+  <path d="M52 62 L63 57 L76 62 L63 67 Z" fill="#a6e3a1" opacity="0.7"/>
+</svg>
