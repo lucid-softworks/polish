@@ -53,6 +53,23 @@ pnpm test-server
 
 Then visit http://localhost:4444 for a list of all test endpoints.
 
+## Permissions
+
+The extension requests only what it needs:
+
+- **activeTab** — to access the current page's content for prettification
+
+On Firefox, additional permissions are required to intercept Content-Type headers before Firefox's built-in viewers take over:
+
+- **webRequest** / **webRequestBlocking** — to rewrite Content-Type headers
+- **\<all_urls\>** — required by the webRequest API
+
+No analytics, no telemetry, no remote config. See [PRIVACY.md](PRIVACY.md) for details.
+
+## License
+
+MIT
+
 ## Built With
 
 - [WXT](https://wxt.dev) — Extension framework
